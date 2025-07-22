@@ -1,0 +1,21 @@
+# Install the astro app
+brew install astro
+
+# initialize the astro dev
+astro dev init
+
+#start to extract 
+astro dev start
+
+# Restart the extract
+astro dev restart
+
+
+
+
+
+
+
+
+
+
